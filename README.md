@@ -6,13 +6,13 @@ A 3-page interactive Power BI dashboard showing where a US retail business makes
 ## Dashboard Preview
 
 ### Executive Overview
-![Executive Overview](screenshots/Executive_Overview.png)
+![Executive Overview](Screenshots/Executive%20Overview.png)
 
 ### Product and Profitability
-![Product and Profitability](screenshots/Product_and_Profitability.png)
+![Product and Profitability](Screenshots/Product%20and%20Profitability.png)
 
 ### Customers and Shipping
-![Customers and Shipping](screenshots/Customers_and_Shipping.png)
+![Customers and Shipping](Screenshots/Customers%20and%20Shipping.png)
 
 ## Business Questions
 - How are sales and profit changing year over year?
@@ -58,8 +58,8 @@ A 3-page interactive Power BI dashboard showing where a US retail business makes
 - Investigate the reasons for low profit in the South and Central regions.
 
 ## How to Use
-1. Download `Superstore_Sales_and_Profitability_Dashboard.pbix`.
+1. Download `Superstore Sales and Profitability Dashboard.pbix`.
 2. Open it in Power BI Desktop.
 3. Use the slicers to filter, and Ctrl + click the buttons to change pages.
 
-A static copy is available in `Superstore_Sales_and_Profitability_Dashboard.pdf`.
+A static copy is available in `Superstore Sales and Profitability Dashboard.pdf`.
